@@ -53,6 +53,7 @@ class GiulioDAmico:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![CCH Tagetik](https://img.shields.io/badge/CCH_Tagetik-003057?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/Databricks-181825?style=for-the-badge&logo=databricks)
 
 ## Contact
 
